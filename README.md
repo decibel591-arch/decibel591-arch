@@ -6,7 +6,7 @@ Add small image files by drag and drop whilst editing README.md files.
 
 Be careful of the Co-Pilot and automatic misspellersssss.  They would have crashed the machine langst.   
 
-Maths is described here 
+Fortunately LaTex is supported and is described here 
 
 https://docs.github.com/en/enterprise-server@3.23/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions
 
