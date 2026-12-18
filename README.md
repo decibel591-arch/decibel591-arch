@@ -11,5 +11,5 @@ Fortunately for Mathe
 
 https://docs.github.com/en/enterprise-server@3.23/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions
 
-
+https://docs.github.com/de/get-started/writing-on-github (in German)
 
