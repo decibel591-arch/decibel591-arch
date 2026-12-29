@@ -9,7 +9,7 @@ Be careful of the Co-Pilot and automatic misspellersssss.  They would have crash
 Fortunately for Mathe 
 ![LaTeX logo](https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg)is supported (but not for the Logo, Logo :-)). 
 <br><br> 
-Sorry, not that one 
+Sorry, not that one (humorous/serious and sensitive)
 
 https://docs.github.com/en/enterprise-server@3.23/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions
 
