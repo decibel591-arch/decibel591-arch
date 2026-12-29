@@ -15,3 +15,9 @@ https://docs.github.com/en/enterprise-server@3.23/get-started/writing-on-github/
 
 https://docs.github.com/de/get-started/writing-on-github (in German)
 
+## Welcome to Decibel
+
+💬 **Have questions or suggestions?**
+[Join the Discussion](../../discussions)
+
+---
