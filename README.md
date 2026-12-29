@@ -17,7 +17,7 @@ https://docs.github.com/de/get-started/writing-on-github (in German)
 
 ## Welcome to Decibel
 
-💬 **Have questions or suggestions?**
-[Join the Discussion](../../discussions)
+💬 **Have questions or suggestions to the repositories?**
+[Then put them here](../../discussions)
 
 ---
